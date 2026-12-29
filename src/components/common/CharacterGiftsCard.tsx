@@ -75,7 +75,7 @@ const CharacterGiftsCard: React.FC<CharacterGiftsCardProps> = ({
       {/* Loved Gifts */}
       <div>
         <SegmentedControl
-          items={lovedGiftItems.sort((a, b) => a.name.localeCompare(b.name))}
+          items={lovedGiftItems}
           selectedItems={allSelectedGifts}
           onClick={onClick}
           onDoubleClick={onDoubleClick}
@@ -90,7 +90,7 @@ const CharacterGiftsCard: React.FC<CharacterGiftsCardProps> = ({
       {likedGifts && likedGifts.length > 0 && (
         <div className="mt-4">
           <SegmentedControl
-            items={likedGiftItems.sort((a, b) => a.name.localeCompare(b.name))}
+            items={likedGiftItems}
             selectedItems={allSelectedGifts}
             onClick={onClick}
             onDoubleClick={onDoubleClick}

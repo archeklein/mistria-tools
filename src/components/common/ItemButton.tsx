@@ -74,10 +74,10 @@ const ItemButton: React.FC<ItemButtonProps> = ({
           isDisabled
             ? "bg-gray-100 text-gray-400 border-gray-200 cursor-not-allowed opacity-60"
             : isSelectedByOthers
-            ? "bg-pink-400 text-white border-pink-400 shadow-md"
-            : `${
-                isMuted ? "bg-gray-200" : "bg-white"
-              } text-gray-700 border-gray-300 hover:border-pink-300 hover:bg-pink-50`
+              ? "bg-pink-400 text-white border-pink-400 shadow-md"
+              : `${
+                  isMuted ? "bg-gray-200" : "bg-white"
+                } text-gray-700 border-gray-300 hover:border-pink-300 hover:bg-pink-50`
         } ${
           isSelected ? "shadow-[inset_0_0_0_2px_#059669] border-none" : ""
         } ${className}`}
@@ -87,36 +87,34 @@ const ItemButton: React.FC<ItemButtonProps> = ({
         onKeyDown={handleKeyDown}
       >
         {/* Icon rendering */}
-        {icon && (
-          <>
-            {typeof icon === "string" ? (
-              <img
-                src={icon}
-                alt={label}
-                className={`w-8 h-8 object-contain ${
-                  isMuted ? "opacity-50" : ""
-                }`}
-                onError={(e) => {
-                  // Fallback to question mark if image fails to load
-                  const target = e.target as HTMLImageElement;
-                  target.style.display = "none";
-                  const fallback = target.nextElementSibling as HTMLElement;
-                  if (fallback) {
-                    fallback.classList.remove("hidden");
-                  }
-                }}
-              />
-            ) : (
-              icon
-            )}
-            {/* Hidden fallback for image load errors */}
-            {typeof icon === "string" && (
-              <div className="hidden w-6 h-6 flex items-center justify-center text-gray-400 font-bold text-lg">
-                ?
-              </div>
-            )}
-          </>
-        )}
+        <>
+          {typeof icon === "string" ? (
+            <img
+              src={icon}
+              alt={label}
+              className={`w-8 h-8 object-contain ${
+                isMuted ? "opacity-50" : ""
+              }`}
+              onError={(e) => {
+                // Fallback to question mark if image fails to load
+                const target = e.target as HTMLImageElement;
+                target.style.display = "none";
+                const fallback = target.nextElementSibling as HTMLElement;
+                if (fallback) {
+                  fallback.classList.remove("hidden");
+                }
+              }}
+            />
+          ) : (
+            icon
+          )}
+          {/* Hidden fallback for image load errors */}
+          {typeof icon === "string" && (
+            <div className="hidden w-6 h-6 flex items-center justify-center text-gray-400 font-bold text-lg">
+              ?
+            </div>
+          )}
+        </>
 
         {/* Fallback icon for when no icon is provided */}
         {!icon && (

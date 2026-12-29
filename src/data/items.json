@@ -17,12 +17,24 @@
       "icon": "Aldarian_sword.webp"
     },
     {
+      "name": "Acorn",
+      "icon": "Acorn.webp"
+    },
+    {
       "name": "Alpaca Wool",
       "icon": "Alpaca_wool.webp"
     },
     {
       "name": "Amber Trapped Insect",
       "icon": "Amber_trapped_insect.webp"
+    },
+    {
+      "name": "Ancient Crystal Goblet",
+      "icon": "Ancient_crystal_goblet.webp"
+    },
+    {
+      "name": "Ancient Coin",
+      "icon": "Ancient_coin.webp"
     },
     {
       "name": "Ancient Gold Coin",
@@ -57,6 +69,10 @@
       "icon": "Apple_pie.webp"
     },
     {
+      "name": "Ash Mushroom",
+      "icon": "Ash_mushroom.webp"
+    },
+    {
       "name": "Baked Potato",
       "icon": "Baked_potato.webp"
     },
@@ -83,6 +99,10 @@
     {
       "name": "Beet Soup",
       "icon": "Beet_soup.webp"
+    },
+    {
+      "name": "Bell Berry",
+      "icon": "Bell_berry.webp"
     },
     {
       "name": "Berries and Cream",
@@ -225,6 +245,10 @@
       "icon": "Cauliflower_curry.webp"
     },
     {
+      "name": "Cave Mushroom",
+      "icon": "Cave_mushroom.webp"
+    },
+    {
       "name": "Cave Shrimp",
       "icon": "Cave_shrimp.webp"
     },
@@ -321,6 +345,10 @@
       "icon": "Coin_lump.webp"
     },
     {
+      "name": "Completely Wrong Map",
+      "icon": "Completely_wrong_map.webp"
+    },
+    {
       "name": "Copper Ingot",
       "icon": "Copper_Ingot.webp"
     },
@@ -385,6 +413,10 @@
       "icon": "Crystal.webp"
     },
     {
+      "name": "Crystal Apple",
+      "icon": "Crystal_apple.webp"
+    },
+    {
       "name": "Crystal Berries",
       "icon": "Crystal_berries.webp"
     },
@@ -393,8 +425,16 @@
       "icon": "Crystal_berry_pie.webp"
     },
     {
+      "name": "Crystal Caterpillar",
+      "icon": "Crystal_caterpillar.webp"
+    },
+    {
       "name": "Crystal Rose",
       "icon": "Crystal_rose.webp"
+    },
+    {
+      "name": "Crystal Wing Moth",
+      "icon": "Crystal_wing_moth.webp"
     },
     {
       "name": "Crystalline Cricket",
@@ -449,8 +489,28 @@
       "icon": "Dog_treat.webp"
     },
     {
-      "name": "Dragon Forged Bracelet",
+      "name": "Dragon-Forged Bracelet",
       "icon": "Dragon_forged_bracelet.webp"
+    },
+    {
+      "name": "Dragon-Forged Core",
+      "icon": "Dragon-forged_core.webp"
+    },
+    {
+      "name": "Dragon-Forged Fang",
+      "icon": "Dragon-forged_fang.webp"
+    },
+    {
+      "name": "Dragon-Forged Horn",
+      "icon": "Dragon-forged_horn.webp"
+    },
+    {
+      "name": "Dragon-Forged Powder",
+      "icon": "Dragon-forged_powder.webp"
+    },
+    {
+      "name": "Dragon Pact Tablet",
+      "icon": "Dragon_pact_tablet.webp"
     },
     {
       "name": "Dragon Scale",
@@ -473,12 +533,20 @@
       "icon": "Duck_mayonnaise.webp"
     },
     {
+      "name": "Earthshroom",
+      "icon": "Earthshroom.webp"
+    },
+    {
       "name": "Emerald",
       "icon": "Emerald.webp"
     },
     {
       "name": "Essence Blossom",
       "icon": "Essence_blossom.webp"
+    },
+    {
+      "name": "Ethereal Grass",
+      "icon": "Ethereal_grass.webp"
     },
     {
       "name": "Fairy Bee",
@@ -491,6 +559,10 @@
     {
       "name": "Fiber",
       "icon": "Fiber.webp"
+    },
+    {
+      "name": "Fire Crystal",
+      "icon": "Fire_crystal.webp"
     },
     {
       "name": "Firefly",
@@ -559,6 +631,10 @@
     {
       "name": "Glowberry Cookies",
       "icon": "Glowberry_cookies.webp"
+    },
+    {
+      "name": "Glowing Mushroom",
+      "icon": "Glowing_mushroom.webp"
     },
     {
       "name": "Gold Ingot",
@@ -829,6 +905,10 @@
       "icon": "Mayonnaise.webp"
     },
     {
+      "name": "Metal Leaf",
+      "icon": "Metal_leaf.webp"
+    },
+    {
       "name": "Meteorite",
       "icon": "Meteorite.webp"
     },
@@ -877,6 +957,10 @@
       "icon": "Monster_hoop.webp"
     },
     {
+      "name": "Monster Mash",
+      "icon": "Monster_mash.webp"
+    },
+    {
       "name": "Monster Powder",
       "icon": "Monster_powder.webp"
     },
@@ -907,6 +991,14 @@
     {
       "name": "Mushroom Steak Dinner",
       "icon": "Mushroom_steak_dinner.webp"
+    },
+    {
+      "name": "Mushroom Rice",
+      "icon": "Mushroom_rice.webp"
+    },
+    {
+      "name": "Muttering Cube",
+      "icon": "Muttering_cube.webp"
     },
     {
       "name": "Narrows Moss",
@@ -955,6 +1047,10 @@
     {
       "name": "Orchid Mantis",
       "icon": "Orchid_mantis.webp"
+    },
+    {
+      "name": "Oyster Mushroom",
+      "icon": "Oyster_mushroom.webp"
     },
     {
       "name": "Pan Fried Bream",
@@ -1039,6 +1135,14 @@
     {
       "name": "Petrified Wood",
       "icon": "Petrified_wood.webp"
+    },
+    {
+      "name": "Pinecone",
+      "icon": "Pinecone.webp"
+    },
+    {
+      "name": "Pineshroom",
+      "icon": "Pineshroom.webp"
     },
     {
       "name": "Pineshroom Toast",
@@ -1571,6 +1675,10 @@
     {
       "name": "Viola",
       "icon": "Viola.webp"
+    },
+    {
+      "name": "Voidite",
+      "icon": "Voidite.webp"
     },
     {
       "name": "Water Chestnut Fritters",

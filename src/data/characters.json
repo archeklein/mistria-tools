@@ -103,6 +103,7 @@
       "liked_gifts": [
         "Beet Soup",
         "Breath of Flame",
+        "Chili Coconut Curry",
         "Chocolate Cake",
         "Crab Cakes",
         "Fish Tacos",
@@ -143,7 +144,7 @@
       "liked_gifts": [
         "Catmint",
         "Celosia",
-        "Chysanthemum",
+        "Chrysanthemum",
         "Cosmos",
         "Crocus",
         "Daffodil",
@@ -1107,6 +1108,47 @@
       ]
     },
     {
+      "name": "Stillwell",
+      "category": "Saturday Market Vendors",
+      "icon": "Stillwell_icon.webp",
+      "isSpoiler": true,
+      "isUnreleased": false,
+      "loved_gifts": [
+        "Ancient Crystal Goblet",
+        "Black Tablet",
+        "Completely Wrong Map",
+        "Crystal Berry Pie",
+        "Crystal Apple",
+        "Fire Crystal",
+        "Fog Orchid",
+        "Red Wine",
+        "Spell Fruit Parfait",
+        "Weightless Stone"
+      ],
+      "liked_gifts": [
+        "Caramelized Moon Fruit",
+        "Coffee",
+        "Crystal Berries",
+        "Crystal Caterpillar",
+        "Crystal Rose",
+        "Crystal Wing Moth",
+        "Crystal",
+        "Crystalline Cricket",
+        "Monster Cookie",
+        "Monster Mash",
+        "Moon Fruit Cake",
+        "Moon Fruit",
+        "Muttering Cube",
+        "Night Queen",
+        "Obsidian",
+        "Poached Pear",
+        "Rose",
+        "Shadow Flower",
+        "Spell Fruit",
+        "Voidite"
+      ]
+    },
+    {
       "name": "Terithia",
       "category": "Townsfolk",
       "icon": "Terithia_icon.png",
@@ -1226,7 +1268,7 @@
         "Simmered Daikon",
         "Steamed Broccoli",
         "Tide Salad",
-        "Turnip And Cabbage Salad"
+        "Turnip and Cabbage Salad"
       ]
     },
     {
@@ -1264,9 +1306,51 @@
         "Golden Rabbit Wool",
         "Golden Feather",
         "Golden Sheep Wool",
+        "Dragon-Forged Bracelet",
         "Ruby",
         "Rusted Treasure Chest",
         "Sapphire"
+      ]
+    },
+    {
+      "name": "Zorel",
+      "category": "Saturday Market Vendors",
+      "icon": "Zorel_icon.webp",
+      "isSpoiler": true,
+      "isUnreleased": false,
+      "loved_gifts": [
+        "Ancient Crystal Goblet",
+        "Crispy Fried Earthshroom",
+        "Crystal Berry Pie",
+        "Crystal Apple",
+        "Metal Leaf",
+        "Miner's Mushroom Stew",
+        "Mushroom Brew",
+        "Mushroom Rice",
+        "Mushroom Steak Dinner",
+        "Pineshroom Toast"
+      ],
+      "liked_gifts": [
+        "Acorn",
+        "Ash Mushroom",
+        "Bell Berry",
+        "Cave Mushroom",
+        "Crystal Berries",
+        "Crystal Rose",
+        "Crystal Wing Moth",
+        "Crystal",
+        "Crystalline Cricket",
+        "Dandelion",
+        "Earthshroom",
+        "Ethereal Grass",
+        "Glowing Mushroom",
+        "Morel Mushroom",
+        "Nettle",
+        "Oyster Mushroom",
+        "Pinecone",
+        "Pineshroom",
+        "Red Toadstool",
+        "Upper Mines Mushroom"
       ]
     }
   ]
