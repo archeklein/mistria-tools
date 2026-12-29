@@ -827,7 +827,7 @@
       "isSpoiler": false,
       "isUnreleased": false,
       "loved_gifts": [
-        "Dragon Forged Bracelet",
+        "Dragon-Forged Bracelet",
         "Gold Ingot",
         "Meteorite",
         "Mistril Ingot",
@@ -1105,6 +1105,47 @@
         "Vegetable Quiche",
         "Veggie Sub Sandwich",
         "White Wine"
+      ]
+    },
+    {
+      "name": "Seridia",
+      "category": "Special Characters",
+      "icon": "Seridia_icon.webp",
+      "isSpoiler": true,
+      "isUnreleased": false,
+      "loved_gifts": [
+        "Dragon Pact Tablet",
+        "Dragon-Forged Core",
+        "Dragon-Forged Fang",
+        "Dragon-Forged Horn",
+        "Dragon-Forged Powder",
+        "Hardened Essence",
+        "Monster Mash",
+        "Perfect Mistril Ore",
+        "Spell Fruit Parfait",
+        "Unknown Dragon Statuette"
+      ],
+      "liked_gifts": [
+        "Ancient Royal Scepter",
+        "Dragon-Forged Bracelet",
+        "Essence Blossom",
+        "Monster Block",
+        "Monster Cookie",
+        "Monster Fang",
+        "Monster Horn",
+        "Monster Powder",
+        "Monster Shell",
+        "Monster Whisker",
+        "Monster Wing",
+        "Night Queen",
+        "Pink Diamond",
+        "Plum Blossom",
+        "Purple Mushroom",
+        "Red Toadstool",
+        "Void Herb",
+        "Void Pearl",
+        "Void Powder",
+        "Void Stone"
       ]
     },
     {

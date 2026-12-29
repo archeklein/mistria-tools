@@ -949,8 +949,20 @@
       "icon": "Monarch_butterfly.webp"
     },
     {
+      "name": "Monster Block",
+      "icon": "Monster_block.webp"
+    },
+    {
       "name": "Monster Cookie",
       "icon": "Monster_cookie.webp"
+    },
+    {
+      "name": "Monster Fang",
+      "icon": "Monster_fang.webp"
+    },
+    {
+      "name": "Monster Horn",
+      "icon": "Monster_horn.webp"
     },
     {
       "name": "Monster Hoop",
@@ -967,6 +979,14 @@
     {
       "name": "Monster Shell",
       "icon": "Monster_shell.webp"
+    },
+    {
+      "name": "Monster Wing",
+      "icon": "Monster_wing.webp"
+    },
+    {
+      "name": "Monster Whisker",
+      "icon": "Monster_whisker.webp"
     },
     {
       "name": "Mont Blanc",
@@ -1215,6 +1235,10 @@
     {
       "name": "Pumpkin Stew",
       "icon": "Pumpkin_stew.webp"
+    },
+    {
+      "name": "Purple Mushroom",
+      "icon": "Purple_mushroom.webp"
     },
     {
       "name": "Quality Small Animal Feed",
@@ -1653,6 +1677,10 @@
       "icon": "Underseaweed.webp"
     },
     {
+      "name": "Unknown Dragon Statuette",
+      "icon": "Unknown_dragon_statuette.webp"
+    },
+    {
       "name": "Upper Mines Mushroom",
       "icon": "Upper_mines_mushroom.webp"
     },
@@ -1675,6 +1703,22 @@
     {
       "name": "Viola",
       "icon": "Viola.webp"
+    },
+    {
+      "name": "Void Herb",
+      "icon": "Void_herb.webp"
+    },
+    {
+      "name": "Void Pearl",
+      "icon": "Void_pearl.webp"
+    },
+    {
+      "name": "Void Powder",
+      "icon": "Void_powder.webp"
+    },
+    {
+      "name": "Void Stone",
+      "icon": "Void_stone.webp"
     },
     {
       "name": "Voidite",
